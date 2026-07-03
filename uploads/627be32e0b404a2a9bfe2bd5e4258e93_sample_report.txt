@@ -1,0 +1,7 @@
+Patient Name: Harish
+Age: 42
+Gender: Male
+Hospital: Attending Diagnostics
+Doctor: Clinical Consultant
+Date: 2026-07-03
+Fasting Blood Sugar: 178.0 mg/dL (Reference Range: 70-99) High
